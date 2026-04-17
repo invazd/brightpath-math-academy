@@ -1,0 +1,9 @@
+{
+  "name": "brightpath-math-academy",
+  "version": "1.0.0",
+  "description": "A dependency-free tutoring platform MVP for K-5 math students.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
